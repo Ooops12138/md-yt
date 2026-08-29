@@ -1,0 +1,16 @@
+# Credentials
+youtube_cookies.txt
+*.cookies.txt
+*.cookie
+
+# Generated downloads and reports
+youtube-albums/
+output/
+*.part
+*.ytdl
+
+# Local tools and caches
+yt-dlp.exe
+.ytdlp-temp/
+__pycache__/
+*.pyc
